@@ -7,6 +7,8 @@
 * Hashes and symbols
 * Duck typing
 * Something about modules
+* method_missing
+* Open classes
 
 # Standard library
 * Strings
