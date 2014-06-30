@@ -15,3 +15,5 @@
 * Enumerable
 
 Things like `%w[ … ]`
+
+Gems = pre-packaged code. Rails is a gem
