@@ -13,3 +13,5 @@
 * Arrays
 * Hashes
 * Enumerable
+
+Things like `%w[ … ]`
