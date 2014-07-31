@@ -1,0 +1,1 @@
+Taught by Professor Williamson _dpw@cs.cornell.edu_, Feifan Zhou _fz75@cornell.edu_, Connor Strynkowski _cjs343@cornell.edu_, and Alex Meyers _ajm339@cornell.edu_
