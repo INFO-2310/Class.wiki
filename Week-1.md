@@ -9,3 +9,5 @@ Request a student account (gives you 5 free repositories): https://education.git
 Try Git: http://try.github.com
 
 Try Ruby: http://tryruby.org
+
+Michael Hartl Ruby on Rails Tutorial: http://www.railstutorial.org/book
