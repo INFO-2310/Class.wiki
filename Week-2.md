@@ -1,7 +1,7 @@
-# Week 2
-
-Notes: 
+## Class Notes:
 https://docs.google.com/presentation/d/15YPeeval2TDBBcJcHi_lyFX0Lx5dMlPTVkbAJS65a_8/edit?usp=sharing
+
+## Resources: 
 
 Ruby on Rails Home:
 http://rubyonrails.org/
