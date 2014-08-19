@@ -20,3 +20,6 @@ http://zurb.com/responsive/design
 
 Mobile First: 
 http://www.lukew.com/ff/entry.asp?933
+
+Cisco Mobile Data Stats 2013:
+http://www.cisco.com/c/en/us/solutions/collateral/service-provider/visual-networking-index-vni/white_paper_c11-520862.html
