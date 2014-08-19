@@ -17,3 +17,6 @@ http://foundation.zurb.com/
 
 More information on Responsive Design:
 http://zurb.com/responsive/design
+
+Mobile First: 
+http://www.lukew.com/ff/entry.asp?933
