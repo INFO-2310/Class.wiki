@@ -32,8 +32,9 @@ end
 
 # Creating string arrays
 words = %w(eggs some break to have)
+
 # Postfix loop
-print(words.pop, ' '') while words.size > 0
+print(words.pop, ' ') while words.size > 0
 
 # Creating and calling methods
 def add_amount(start, amount = 1)
