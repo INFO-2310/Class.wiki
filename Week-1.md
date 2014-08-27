@@ -1,7 +1,7 @@
 ### Class Notes:
 https://docs.google.com/presentation/d/1dmEAZBpmfJ4wFRJ3B-5KDgf9tLUy9CuQMxBw6jpUAQs/edit?usp=sharing
 
-*Ruby code examples*
+**Ruby code examples**  
 https://github.com/INFO-2310/Class/wiki/Ruby-code-examples
 
 ### Homework:
