@@ -41,7 +41,7 @@ def add_amount(start, amount = 1)
   # Implicitly returns last expression of function
   start + amount
 end
-add_amount(2)
+add_amount 2
 
 add_amount(2, 3)
 
