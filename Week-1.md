@@ -20,6 +20,9 @@ Michael Hartl Ruby on Rails Tutorial: http://www.railstutorial.org/book
 **OS X:** (We'll be using PostgreSQL)  
 https://gorails.com/setup/osx/10.9-mavericks
 
+Install the toolbelt: https://toolbelt.heroku.com/osx  
+Let us know or visit us in OH if you get stuck anywhere
+
 **Windows:**
 
 1. Grab VMWare Player: https://my.vmware.com/web/vmware/free#desktop_end_user_computing/vmware_player/6_0
