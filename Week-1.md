@@ -23,6 +23,9 @@ https://gorails.com/setup/osx/10.9-mavericks
 Install the toolbelt: https://toolbelt.heroku.com/osx  
 Let us know or visit us in OH if you get stuck anywhere
 
+Homebrew (for installing Rails-related stuff): http://brew.sh/#install
+`ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
+
 **Windows:**
 
 1. Grab VMWare Player: https://my.vmware.com/web/vmware/free#desktop_end_user_computing/vmware_player/6_0
