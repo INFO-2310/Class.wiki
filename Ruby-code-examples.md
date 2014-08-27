@@ -1,14 +1,14 @@
 ```ruby
 'a' * 3
-> 'aaa'
 
 [0, 1, 2] << 3
-> [0, 1, 2, 3]
+
 [0, 1, 2].push(3)
-> [0, 1, 2, 3]
+
 # Don't need parens for a method call
 [0, 1, 2].push 3
-> [0, 1, 2, 3]
+
+
 
 # Hash syntax
 { name: 'Alex', email: 'ajm339@cornell.edu', id: 3 }
@@ -42,21 +42,20 @@ def add_amount(start, amount = 1)
   start + amount
 end
 add_amount(2)
-> 3
+
 add_amount(2, 3)
-> 5
+
+
 
 # Blocks
 [0,1,2,3].map{ |t| t +1 }
-> [1, 2, 3, 4]
+
 
 # Multi-line blocks
 %w(a b c).each do |letter|
   puts letter
 end
-> a
-  b
-  c
+
 
 k = 'aa'
 k.next
