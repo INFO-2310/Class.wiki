@@ -17,7 +17,8 @@ Michael Hartl Ruby on Rails Tutorial: http://www.railstutorial.org/book
 
 ### Setup Rails ###
 
-**OS X:** https://gorails.com/setup/osx/10.9-mavericks
+**OS X:** (We'll be using PostgreSQL)  
+https://gorails.com/setup/osx/10.9-mavericks
 
 **Windows:**
 
