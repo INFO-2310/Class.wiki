@@ -50,14 +50,14 @@ add_amount(2, 3)
 > [1, 2, 3, 4]
 
 # Multi-line blocks
-[“a”,”b”,”c”].each do |letter|
+%w(a b c).each do |letter|
   puts letter
 end
 > a
   b
   c
 
-k = “aa”
+k = 'aa'
 k.next
 k
 k.next!
