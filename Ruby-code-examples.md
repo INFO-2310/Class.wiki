@@ -1,19 +1,19 @@
 ```ruby
-‘a’ * 3
-> ‘aaa’
+'a' * 3
+> 'aaa'
 
 [0, 1, 2] << 3
 > [0, 1, 2, 3]
 [0, 1, 2].push(3)
 > [0, 1, 2, 3]
-# Don’t need parens for a method call
+# Don't need parens for a method call
 [0, 1, 2].push 3
 > [0, 1, 2, 3]
 
 # Hash syntax
-{ name: ‘Alex’, email: ‘ajm339@cornell.edu’, id: 3 }
-# Sometimes you’ll see code that looks like this (old style)
-{ :name => ‘Alex’, :email => ‘ajm339@cornell.edu’, :id => 3 }
+{ name: 'Alex', email: 'ajm339@cornell.edu', id: 3 }
+# Sometimes you'll see code that looks like this (old style)
+{ :name => 'Alex', :email => 'ajm339@cornell.edu', :id => 3 }
 
 # If statement
 if true
@@ -63,5 +63,5 @@ k
 k.next!
 10.times { puts k.next! }
 
-[*(0..9)] # Connor wtf how did you find this
+[*(0..9)]
 ```
