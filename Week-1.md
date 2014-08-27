@@ -26,3 +26,5 @@ Michael Hartl Ruby on Rails Tutorial: http://www.railstutorial.org/book
 3. Open VMWare Player, click the Player menu in the top-left
 4. File > Open
 5. Open the VM inside the ZIP you downloaded
+
+Let us know if anything goes wrong
