@@ -14,3 +14,12 @@ Try Git: http://try.github.com
 Try Ruby: http://tryruby.org
 
 Michael Hartl Ruby on Rails Tutorial: http://www.railstutorial.org/book
+
+### Setup Rails ###
+*OS X:* https://gorails.com/setup/osx/10.9-mavericks
+*Windows:*
+1. Grab VMWare Player: https://my.vmware.com/web/vmware/free#desktop_end_user_computing/vmware_player/6_0
+2. Download VM: https://www.dropbox.com/s/q7w8zcpgu1ne2uk/Ubuntu%20%28Take%202%29.zip?dl=0
+3. Open VMWare Player, click the Player menu in the top-left
+4. File > Open
+5. Open the VM inside the ZIP you downloaded
