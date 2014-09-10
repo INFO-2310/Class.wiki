@@ -6,4 +6,4 @@
 
 [Week 2](https://github.com/INFO-2310/Class/wiki/Week-2)
 
-[Week 3]
+[Week 3] (https://github.com/INFO-2310/Class/wiki/Week-3)
