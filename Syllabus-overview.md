@@ -24,9 +24,10 @@ This will probably change based on how much we get through in each lecture.
 
 # Lecture 5 (9/24)
 * Unit tests with RSpec
-* Getting data with AJAX (JSON, raw HTML)
+* Partials, navigation bar with Foundation
 
 # Lecture 6 (10/1)
+* Getting data with AJAX (JSON, raw HTML)
 * Introduction to ReactJS
 * Render views in React
 
