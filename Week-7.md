@@ -1,6 +1,8 @@
 ## Class Notes
-
 https://docs.google.com/presentation/d/1Bvsgw2g5KQVl1UKouuGJobvVZ_xSF-ejEYrSyxRh324/edit?usp=sharing
+
+## Code repo
+https://github.com/INFO-2310/javascript_tutorial
 
 ## Resources
 * [Learn Javascript](http://www.codecademy.com/en/tracks/javascript)
