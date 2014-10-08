@@ -13,3 +13,5 @@
 [Week 5](https://github.com/INFO-2310/Class/wiki/Week-5)
 
 [Week 6](https://github.com/INFO-2310/Class/wiki/Week-6)
+
+[Week 7](https://github.com/INFO-2310/Class/wiki/Week-7)
